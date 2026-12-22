@@ -1,0 +1,38 @@
+export const instructors = [
+  {
+    id: 'maya-chen',
+    name: 'Maya Chen',
+    photo: 'https://i.pravatar.cc/160?img=47',
+    role: 'Frontend engineer',
+    expertise: 'React, JavaScript, and building accessible interfaces',
+    bio: 'Maya has spent the last eight years helping small product teams turn ambitious ideas into useful web apps. Her lessons make room for the “why,” not just the syntax.',
+    courseIds: ['react-interfaces', 'full-stack-javascript', 'java-object-oriented'],
+  },
+  {
+    id: 'arjun-patel',
+    name: 'Arjun Patel',
+    photo: 'https://i.pravatar.cc/160?img=12',
+    role: 'Python educator & data engineer',
+    expertise: 'Python, practical statistics, and data storytelling',
+    bio: 'Arjun started teaching after noticing how many smart people felt shut out by data jargon. He uses familiar examples and small, repeatable experiments.',
+    courseIds: ['python-automation', 'python-data', 'data-storytelling', 'statistics-in-practice'],
+  },
+  {
+    id: 'lena-brooks',
+    name: 'Lena Brooks',
+    photo: 'https://i.pravatar.cc/160?img=44',
+    role: 'ML researcher & cloud architect',
+    expertise: 'Machine learning, cloud foundations, and practical security',
+    bio: 'Lena works at the intersection of applied machine learning and reliable infrastructure. She is especially interested in helping beginners ask better questions about AI.',
+    courseIds: ['machine-learning-first-steps', 'cloud-foundations', 'cybersecurity-everyday'],
+  },
+  {
+    id: 'noah-williams',
+    name: 'Noah Williams',
+    photo: 'https://i.pravatar.cc/160?img=59',
+    role: 'Product designer',
+    expertise: 'UI/UX, design systems, and inclusive product design',
+    bio: 'Noah has helped teams build and maintain design systems for products used by millions. He teaches the craft details and the collaboration habits behind them.',
+    courseIds: ['ui-design-foundations', 'design-systems-in-practice'],
+  },
+]

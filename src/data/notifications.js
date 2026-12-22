@@ -1,0 +1,38 @@
+export const notifications = [
+  {
+    id: 'notification-1',
+    title: 'Your learning streak is waiting',
+    detail: 'A short lesson today will keep your 9-day streak going.',
+    time: 'Today',
+    type: 'streak',
+    unread: true,
+    href: '/dashboard',
+  },
+  {
+    id: 'notification-2',
+    title: 'A new lesson is ready',
+    detail: 'Continue with “Make the interface respond” in your React course.',
+    time: 'Yesterday',
+    type: 'lesson',
+    unread: true,
+    href: '/courses/react-interfaces',
+  },
+  {
+    id: 'notification-3',
+    title: 'You earned a certificate',
+    detail: 'Your UI Design Foundations certificate is ready to view.',
+    time: 'Dec 13',
+    type: 'certificate',
+    unread: false,
+    href: '/courses/ui-design-foundations',
+  },
+  {
+    id: 'notification-4',
+    title: 'New courses in the library',
+    detail: 'Take a look at the new Python and cloud learning paths.',
+    time: 'Dec 10',
+    type: 'course',
+    unread: false,
+    href: '/courses',
+  },
+]
